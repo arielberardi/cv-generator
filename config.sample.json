@@ -1,0 +1,70 @@
+{
+  "profile": {
+    "full_name": "John Doe",
+    "email": "john.doe@example.com",
+    "linkedin": "johndoe",
+    "address": "London, United Kingdom"
+  },
+  "resumes": [
+    {
+      "name": "Sample Resume",
+      "summary": "This is a sample profile summary.",
+      "experiences": ["software_engineer_company_a", "data_analyst_company_b"],
+      "skills": ["python_skill", "next_js_skill"],
+      "courses": ["machine_learning_course", "data_science_course"]
+    },
+    {
+      "name": "Sample Resume 2",
+      "summary": "This is anothera sample profile summary.",
+      "experiences": ["data_analyst_company_b"],
+      "skills": ["python_skill", "next_js_skill"],
+      "courses": ["machine_learning_course", "data_science_course"]
+    }
+  ],
+  "experiences": {
+    "software_engineer_company_a": {
+      "position": "Software Engineer",
+      "company": "Company A",
+      "location": "London, UK",
+      "start_date": "Apr, 2023",
+      "end_date": "Present",
+      "description": "Worked on developing web applications using Python<br /> and Django."
+    },
+    "data_analyst_company_b": {
+      "position": "Data Analyst",
+      "company": "Company B",
+      "location": "London, UK",
+      "start_date": "Jun, 2018",
+      "end_date": "Dec, 2019",
+      "description": "Analyzed data trends and created reports using SQL and Excel."
+    }
+  },
+  "skills": {
+    "python_skill": {
+      "name": "Python",
+      "type": "languages"
+    },
+    "aws_cloud_skill": {
+      "name": "AWS",
+      "type": "platforms"
+    },
+    "next_js_skill": {
+      "name": "NextJS",
+      "type": "frameworks"
+    }
+  },
+  "courses": {
+    "machine_learning_course": {
+      "name": "Machine Learning",
+      "institution": "Coursera",
+      "certificate_url": "https://www.coursera.org/certificate/123456",
+      "completed_at": "2021"
+    },
+    "data_science_course": {
+      "name": "Data Science",
+      "institution": "edX",
+      "certificate_url": "https://www.edx.org/certificate/123456",
+      "completed_at": "2020"
+    }
+  }
+}

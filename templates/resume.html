@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Example" />
+    <title>{{ profile.full_name }} - Resume</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Times New Roman", Times, serif;
+        width: 100%;
+        padding: 1rem 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+      p {
+        margin-bottom: 0.25rem;
+      }
+    </style>
+  </head>
+  <body style="font-family: 'Times New Roman', Times, serif">
+    <header style="text-align: center">
+      <h1 style="font-size: 3rem">{{ profile.full_name }}</h1>
+      <p>{{ profile.address }}</p>
+      <p>
+        {{ profile.email }} |
+        <a href="https://www.linkedin.com/in/{{ profile.linkedin }}"
+          >LinkedIn</a
+        >
+      </p>
+    </header>
+    <section style="width: 100%">
+      <h3 style="text-transform: uppercase">Summary</h3>
+      <div style="border-bottom: 1px solid gray; margin-bottom: 0.75rem"></div>
+      <p>{{ summary }}</p>
+    </section>
+    <section style="width: 100%">
+      <h3 style="text-transform: uppercase">Skills</h3>
+      <div style="border-bottom: 1px solid gray; margin-bottom: 0.75rem"></div>
+      <div
+        style="grid-template-columns: repeat(3, 1fr); display: grid; gap: 1rem"
+      >
+        <div>
+          <p><b>Programming Languages</b></p>
+          <ul style="list-style-type: disc; padding-left: 1.25rem">
+            {{ skills.languages }}
+          </ul>
+        </div>
+        <div>
+          <p><b>Frameworks & Libraries</b></p>
+          <ul style="list-style-type: disc; padding-left: 1.25rem">
+            {{ skills.frameworks }}
+          </ul>
+        </div>
+        <div>
+          <p><b>Tools & Platforms</b></p>
+          <ul style="list-style-type: disc; padding-left: 1.25rem">
+            {{ skills.platforms }}
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section style="width: 100%">
+      <h3 style="text-transform: uppercase">Work Experience</h3>
+      <div style="border-bottom: 1px solid gray; margin-bottom: 0.75rem"></div>
+      {{ experiences }}
+    </section>
+    <section style="width: 100%">
+      <h3 style="text-transform: uppercase">Courses</h3>
+      <div style="border-bottom: 1px solid gray; margin-bottom: 0.75rem"></div>
+      {{ courses }}
+    </section>
+  </body>
+</html>
