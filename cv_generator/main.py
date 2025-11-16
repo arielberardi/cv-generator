@@ -96,25 +96,21 @@ def generate_pdf(name: str, data: PDFData):
         html_courses += html_course_template.render(**course.model_dump())
 
     # Generate HTML for skills
-    html_skills_languages = ""
-    html_skills_frameworks = ""
-    html_skills_platforms = ""
+    html_skills_proeficient = ""
+    html_skills_familiarity = ""
     for skill in data.skills:
-        if skill.type == "languages":
-            html_skills_languages += f"<li>{skill.name}</li>"
-        elif skill.type == "platforms":
-            html_skills_platforms += f"<li>{skill.name}</li>"
-        elif skill.type == "frameworks":
-            html_skills_frameworks += f"<li>{skill.name}</li>"
+        if skill.type == "skilled":
+            html_skills_proeficient += f"<li>{skill.name}</li>"
+        elif skill.type == "familiarity":
+            html_skills_familiarity += f"<li>{skill.name}</li>"
 
     # Generate Final Resume
     html_final_resume = html_resume_template.render(
         profile=data.profile,
         summary=data.summary,
         skills={
-            "languages": html_skills_languages,
-            "frameworks": html_skills_frameworks,
-            "platforms": html_skills_platforms,
+            "proeficient": html_skills_proeficient,
+            "familiarity": html_skills_familiarity,
         },
         experiences=html_experiences,
         courses=html_courses,

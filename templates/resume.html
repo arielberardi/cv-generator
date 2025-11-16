@@ -44,24 +44,36 @@
       <h3 style="text-transform: uppercase">Skills</h3>
       <div style="border-bottom: 1px solid gray; margin-bottom: 0.75rem"></div>
       <div
-        style="grid-template-columns: repeat(3, 1fr); display: grid; gap: 1rem"
+        style="grid-template-columns: repeat(2, 1fr); display: grid; gap: 1rem"
       >
         <div>
-          <p><b>Programming Languages</b></p>
-          <ul style="list-style-type: disc; padding-left: 1.25rem">
-            {{ skills.languages }}
+          <p><b>Proeficient at:</b></p>
+          <ul
+            style="
+              list-style-type: disc;
+              padding-left: 1.25rem;
+              display: flex;
+              flex-direction: column;
+              flex-wrap: wrap;
+              max-height: 100px;
+            "
+          >
+            {{ skills.proeficient }}
           </ul>
         </div>
         <div>
-          <p><b>Frameworks & Libraries</b></p>
-          <ul style="list-style-type: disc; padding-left: 1.25rem">
-            {{ skills.frameworks }}
-          </ul>
-        </div>
-        <div>
-          <p><b>Tools & Platforms</b></p>
-          <ul style="list-style-type: disc; padding-left: 1.25rem">
-            {{ skills.platforms }}
+          <p><b>Familiarity with:</b></p>
+          <ul
+            style="
+              list-style-type: disc;
+              padding-left: 1.25rem;
+              display: flex;
+              flex-direction: column;
+              flex-wrap: wrap;
+              max-height: 100px;
+            "
+          >
+            {{ skills.familiarity }}
           </ul>
         </div>
       </div>

@@ -42,15 +42,15 @@
   "skills": {
     "python_skill": {
       "name": "Python",
-      "type": "languages"
+      "type": "skilled"
     },
     "aws_cloud_skill": {
       "name": "AWS",
-      "type": "platforms"
+      "type": "familiarity"
     },
     "next_js_skill": {
       "name": "NextJS",
-      "type": "frameworks"
+      "type": "skilled"
     }
   },
   "courses": {
