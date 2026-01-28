@@ -29,10 +29,13 @@
       <h1 style="font-size: 3rem">{{ profile.full_name }}</h1>
       <p>{{ profile.address }}</p>
       <p>
-        {{ profile.email }} |
+        {{ profile.email }}
+        |
         <a href="https://www.linkedin.com/in/{{ profile.linkedin }}"
-          >LinkedIn</a
-        >
+          >LinkedIn</a>
+        |
+        <a href="https://github.com/{{ profile.github }}"
+          >Github</a>
       </p>
     </header>
     <section style="width: 100%">
@@ -84,7 +87,7 @@
       {{ experiences }}
     </section>
     <section style="width: 100%">
-      <h3 style="text-transform: uppercase">Courses</h3>
+      <h3 style="text-transform: uppercase">Certifications</h3>
       <div style="border-bottom: 1px solid gray; margin-bottom: 0.75rem"></div>
       {{ courses }}
     </section>
